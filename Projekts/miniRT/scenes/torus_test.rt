@@ -1,0 +1,20 @@
+# ====== DONUT FRONT-VIEW ======================================================
+A 0.15                         255,255,255
+
+# Camera: gleicher y-Level wie Toruszentrum, frontal aus +Z
+C 0,1.2,8                      0,0,-1                     55
+
+# Lights: Key + Fill für schöne Kanten am Loch
+L 3,5,6                        1.00                       255,245,220
+L -4,2,4                       0.30                       180,200,255
+
+# Boden (leicht spiegelnd)
+pl 0,0,0                       0,1,0                      66,81,113       spc:0.2,15 mir:0
+
+# Optional: Backdrop hinten für bessere Silhouette (abschaltbar)
+pl 0,1.2,-10                   0,0,1                      13,18,28        spc:0,0    mir:0
+
+# Torus (horizontal = Achse nach oben, also 0,1,0)
+#            center         axis        major_d  tube_d   color                 material
+to           0,1.2,0        0,1,0       6.0      2.0      220,160,90           spc:0.3,25 mir:0.05
+

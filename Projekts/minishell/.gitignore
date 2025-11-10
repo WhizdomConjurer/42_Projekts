@@ -1,0 +1,10 @@
+a.out
+*/a.out
+_*
+*.dSYM
+*.o
+*.a
+minishell
+tmp*
+obj
+.vscode

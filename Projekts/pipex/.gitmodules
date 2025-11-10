@@ -1,0 +1,3 @@
+[submodule "libft"]
+	path = libft
+	url = git@vogsphere.42heilbronn.de:vogsphere/intra-uuid-cc7eacee-cc44-49c0-8d4a-55705091dc6d-6427004-reriebsc

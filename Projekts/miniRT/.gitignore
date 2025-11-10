@@ -1,0 +1,15 @@
+miniRT
+*.dSYM
+_*
+*/*.o
+*/*/*.o
+*/*/*/*.o
+renderer
+libft_extend/libft.a
+gmon.out
+perf.data*
+render/multithreading.c
+qInterceptor.o
+old_multithreading
+render/terrain.c
+render/true_thread_context.*
